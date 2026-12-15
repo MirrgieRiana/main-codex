@@ -1,5 +1,5 @@
 ---
-name: ifr25ku-repository
+name: ifr25ku
 description: IFR25KUに関する情報
 ---
 GitHub: MirrgieRiana/IFR25KU
