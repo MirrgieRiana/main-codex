@@ -6,6 +6,8 @@ description: コミットの仕方
 /AGENTS.md
 /.github/copilot-instructions.md
 
+規則の中で慣例も尊重してね
+
 コミットメッセージは極力詳細に書いてね
 
 著者とコミッターは環境のデフォルトを使わないでね
