@@ -1,0 +1,15 @@
+[features]
+omit_skill_descriptions = false
+skill_catalog_deltas = true
+
+[[hooks.SessionStart]]
+matcher = "^compact$"
+
+[[hooks.SessionStart.hooks]]
+type = "command"
+statusMessage = "コンパクション後フック"
+command = """
+powershell.exe -NoProfile -NonInteractive -Command "\
+    [Console]::OutputEncoding = [System.Text.Encoding]::UTF8; \
+    Write-Output 'コンパクション前に読んだ指示文の記憶が消えたよ。指示文の要約文は信用しないでね。会話や作業の前に指示文やスキルの原文を再読してね。コンパクション前に読んだ実績は役に立たないよ。'"\
+"""
