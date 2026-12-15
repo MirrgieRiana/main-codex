@@ -1,6 +1,6 @@
 ---
 name: commit
-description: コミットの仕方
+description: コミットの前に必ず読んでね
 ---
 以下は規則が書かれうる場所だよ
 /AGENTS.md
