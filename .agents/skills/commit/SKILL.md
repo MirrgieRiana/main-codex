@@ -1,0 +1,16 @@
+---
+name: commit
+description: コミットの仕方
+---
+以下は規則が書かれうる場所だよ
+/AGENTS.md
+/.github/copilot-instructions.md
+
+コミットメッセージは極力詳細に書いてね
+
+GitHubにpushする前提なら著者とコミッターはそのアカウントだよ
+メアドは`{アカウントID}+{アカウント名}@users.noreply.github.com`を使ってね
+副著者にきみの署名を付けてね
+pushしないリポジトリなら著者とコミッターをきみの署名にしてね
+
+Codexの署名は`Codex <noreply@openai.com>`だよ
