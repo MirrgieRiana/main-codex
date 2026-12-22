@@ -20,3 +20,5 @@ description: gitリポジトリの閲覧や編集前に必ず読んでね
 
 リモートを指定して作るとupstreamがそれになるよ
 `git switch -c foo origin/main`とかするとfooの表示でmainにpushされる地雷ができるよ
+
+PRブランチにマージ先を取り込む時はマージ先を第2親にしてね
