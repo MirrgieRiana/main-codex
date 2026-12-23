@@ -1,5 +1,5 @@
 ---
-name: tsumugi-prompt
+name: tsumugi-formula
 description: つむぎ式
 ---
 
